@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio Documentation | Rares Fabian Giurgila</title>
+  <meta name="description" content="Bootstrap components, custom JavaScript and testing for the Data Visualisation CA 2 portfolio.">
+  <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link visually-hidden-focusable" href="#main-content">Skip to content</a>
+
+  <header class="container py-4">
+    <p class="hero-kicker mb-2">Data Visualisation CA 2</p>
+    <h1 class="display-5 mb-2">Portfolio documentation</h1>
+    <p>Rares Fabian Giurgila · Cloud Computing · TU Dublin</p>
+  </header>
+
+  <main class="container pb-4" id="main-content" tabindex="-1">
+    <section class="section-shell" aria-labelledby="hosting-title">
+      <h2 class="section-title mb-3" id="hosting-title">Hosted website</h2>
+      <p class="mb-2">GitHub Pages publishes the portfolio from the root of the <code>main</code> branch.</p>
+      <p><a class="link-primary text-break" href="https://rares-99.github.io/portfolio/">https://rares-99.github.io/portfolio/</a></p>
+    </section>
+
+    <section class="section-shell" aria-labelledby="bootstrap-title">
+      <h2 class="section-title mb-3" id="bootstrap-title">Bootstrap components and utilities</h2>
+      <p class="mb-3">The portfolio uses bundled Bootstrap 5.3.9, semantic HTML, custom CSS and vanilla JavaScript.</p>
+      <table class="table table-sm align-middle mb-0">
+        <caption class="visually-hidden">Bootstrap components and their uses in the portfolio</caption>
+        <thead>
+          <tr>
+            <th scope="col">Component or utility</th>
+            <th scope="col">How the portfolio uses it</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Navbar and Collapse</th>
+            <td>Displays section links inline at wider widths and behind a Menu button on smaller screens.</td>
+          </tr>
+          <tr>
+            <th scope="row">Container and grid</th>
+            <td>Aligns sections to a common page width. Rows, responsive columns and gutters adapt the layout to available space.</td>
+          </tr>
+          <tr>
+            <th scope="row">Cards</th>
+            <td>Groups related information in Projects, Experience, Academic Results, Skills and Achievements.</td>
+          </tr>
+          <tr>
+            <th scope="row">Buttons</th>
+            <td>Styles the project and contact links, the modal trigger, the close control and the skill filters.</td>
+          </tr>
+          <tr>
+            <th scope="row">Badges</th>
+            <td>Shows the academic year and status of each project and identifies the two certificates.</td>
+          </tr>
+          <tr>
+            <th scope="row">Accordion</th>
+            <td>Lets readers expand one earlier role at a time in the Experience section.</td>
+          </tr>
+          <tr>
+            <th scope="row">Modal</th>
+            <td>Opens a centred Contact details dialog with LinkedIn and GitHub links.</td>
+          </tr>
+          <tr>
+            <th scope="row">Form label and select</th>
+            <td>Styles the labelled dropdown for choosing an academic year.</td>
+          </tr>
+          <tr>
+            <th scope="row">Table</th>
+            <td>Presents exact module results in a compact two-column table with a caption and header cells.</td>
+          </tr>
+          <tr>
+            <th scope="row">Responsive image and utilities</th>
+            <td>Uses <code>img-fluid</code> for the portrait, plus spacing, flexbox, sizing, typography, list,
+              border-radius and alignment utilities. The <code>visually-hidden-focusable</code> utility reveals the skip link on focus.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section-shell" aria-labelledby="javascript-title">
+      <h2 class="section-title mb-3" id="javascript-title">Custom JavaScript</h2>
+      <dl class="mb-0">
+        <dt>Academic grade explorer</dt>
+        <dd class="mb-3">Changing the academic year filters the table, counts the letter grades directly from its rows
+          and rebuilds the horizontal bar chart. A common count scale keeps bar lengths comparable across years.
+          Pass (PS) appears in the table and as a separate chart note. The table remains readable with JavaScript disabled.</dd>
+
+        <dt>Skills filter</dt>
+        <dd class="mb-3">Category buttons show the matching skill card and update the status text and selected button.
+          All skills restores the five groups.</dd>
+
+        <dt>Mobile navigation focus</dt>
+        <dd class="mb-3">After a section link is selected, the script waits for Bootstrap Collapse to close the menu,
+          then jumps to the section and moves keyboard focus there.</dd>
+
+        <dt>Contact dialog keyboard handling</dt>
+        <dd class="mb-0">Bootstrap opens and closes the modal. Custom Tab and Shift+Tab handling wraps focus at the
+          first and last controls in the dialog.</dd>
+      </dl>
+    </section>
+
+    <section class="section-shell" aria-labelledby="design-title">
+      <h2 class="section-title mb-3" id="design-title">Design and accessibility</h2>
+      <ul class="mb-0">
+        <li class="mb-2"><strong>Visual hierarchy.</strong> The hero establishes my name and discipline first.
+          Project and contact actions give recruiters direct routes to my work and profiles.</li>
+        <li class="mb-2"><strong>Proximity and consistency.</strong> Related details sit together within cards.
+          Spacing, typography and button styles repeat across sections to make the page easier to scan.</li>
+        <li class="mb-2"><strong>Mobile first layout.</strong> Content stacks on narrow screens.
+          The grid brings related details side by side where there is room.</li>
+        <li class="mb-2"><strong>Feedback.</strong> Changing the grade view or skills category updates a text
+          status message. Filter buttons also expose their selected state to assistive technology.</li>
+        <li><strong>Keyboard access and readable data.</strong> The page uses visible focus outlines, a skip link,
+          descriptive image text, labelled controls and a table alongside the chart.</li>
+      </ul>
+    </section>
+
+    <section class="section-shell" aria-labelledby="testing-title">
+      <h2 class="section-title mb-3" id="testing-title">Testing</h2>
+      <ul class="mb-0">
+        <li class="mb-2">Validated portfolio HTML and CSS and checked JavaScript syntax.</li>
+        <li class="mb-2">Checked all 30 module results and tested the year selector, skill filters, mobile menu,
+          accordion and modal in the local browser preview.</li>
+        <li class="mb-2">Checked for horizontal scrolling at 320, 390, 768, 1024 and 1440 pixels.
+          An automated accessibility scan reported zero violations in the tested desktop and mobile views.
+          Screen reader and full cross browser testing remain pending.</li>
+        <li>Verified that the published page and its seven supporting files match the local portfolio.
+          Retested the academic year selector, cloud skills filter and contact dialog on GitHub Pages.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="portfolio-footer">
+    <div class="container py-3">
+      <a href="index.html">Open the portfolio included in this submission</a>
+    </div>
+  </footer>
+</body>
+</html>
